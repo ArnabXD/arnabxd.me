@@ -109,7 +109,7 @@ export function ogImages(): AstroIntegration {
 					count++;
 				}
 
-				logger.info(`Generated ${count} OG images → dist/og/`);
+				logger.info(`Generated ${count} OG images → og/`);
 			},
 		},
 	};
