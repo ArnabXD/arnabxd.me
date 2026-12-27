@@ -4,7 +4,7 @@ import tseslint from "typescript-eslint";
 import tsParser from "@typescript-eslint/parser";
 
 export default [
-	{ ignores: ["dist/**", ".astro/**"] },
+	{ ignores: ["dist/**", ".astro/**", ".cloudflare/**"] },
 	eslint.configs.recommended,
 	...tseslint.configs.recommended,
 	...astro.configs["flat/recommended"],
